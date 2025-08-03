@@ -9,13 +9,14 @@ echo "フィボナッチベンチマーク (n=$N) を開始..."
 # Rustのコンパイル
 echo "Rustコードをコンパイル中..."
 rustc -O rust/fib.rs -o rust/fib
+go build -o go/fib go/fib.go
 
 # ベンチマーク実行
 echo "ベンチマーク実行中..."
 hyperfine -r 10 \
   --export-csv result.csv \
   "./rust/fib $N" \
-  "go run go/fib.go $N" \
+  "./go/fib $N" \
   "node node/fib.js $N" \
   "php php/fib.php $N"
 
