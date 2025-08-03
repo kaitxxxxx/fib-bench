@@ -1,0 +1,48 @@
+# OS ファイル
+.DS_Store
+Thumbs.db
+
+# エディタファイル
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.history/
+
+# ビルドファイル
+target/
+build/
+dist/
+*.exe
+*.out
+*.bin
+
+# 依存関係
+node_modules/
+vendor/
+
+# ログファイル
+*.log
+
+# 一時ファイル
+*.tmp
+*.temp
+.cache/
+
+# 言語固有
+# Rust
+Cargo.lock
+
+# Go
+go.sum
+
+# PHP
+composer.lock
+
+# Node.js
+package-lock.json
+yarn.lock 
+
+result.csv
+*.csv
